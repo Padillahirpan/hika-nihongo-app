@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3947071436",
+    "project_id": "hika-nihongo",
+    "storage_bucket": "hika-nihongo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3947071436:android:6116b020e490e73fa8bf69",
+        "android_client_info": {
+          "package_name": "com.example.hika_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCULFnrHQ39a-mLkDseefi4SPky0hpsVkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
